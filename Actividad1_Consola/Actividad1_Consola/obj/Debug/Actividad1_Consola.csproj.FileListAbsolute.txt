@@ -1,0 +1,7 @@
+C:\Users\Juan.277\source\repos\Actividad1_Consola\Actividad1_Consola\bin\Debug\Actividad1_Consola.exe.config
+C:\Users\Juan.277\source\repos\Actividad1_Consola\Actividad1_Consola\bin\Debug\Actividad1_Consola.exe
+C:\Users\Juan.277\source\repos\Actividad1_Consola\Actividad1_Consola\bin\Debug\Actividad1_Consola.pdb
+C:\Users\Juan.277\source\repos\Actividad1_Consola\Actividad1_Consola\obj\Debug\Actividad1_Consola.csproj.AssemblyReference.cache
+C:\Users\Juan.277\source\repos\Actividad1_Consola\Actividad1_Consola\obj\Debug\Actividad1_Consola.csproj.CoreCompileInputs.cache
+C:\Users\Juan.277\source\repos\Actividad1_Consola\Actividad1_Consola\obj\Debug\Actividad1_Consola.exe
+C:\Users\Juan.277\source\repos\Actividad1_Consola\Actividad1_Consola\obj\Debug\Actividad1_Consola.pdb

@@ -1,0 +1,10 @@
+C:\Users\Juan.277\source\repos\proyectoCoppel\proyectoCoppel\obj\Debug\proyectoCoppel.csproj.AssemblyReference.cache
+C:\Users\Juan.277\source\repos\proyectoCoppel\proyectoCoppel\obj\Debug\proyectoCoppel.Form1.resources
+C:\Users\Juan.277\source\repos\proyectoCoppel\proyectoCoppel\obj\Debug\proyectoCoppel.Properties.Resources.resources
+C:\Users\Juan.277\source\repos\proyectoCoppel\proyectoCoppel\obj\Debug\proyectoCoppel.csproj.GenerateResource.cache
+C:\Users\Juan.277\source\repos\proyectoCoppel\proyectoCoppel\obj\Debug\proyectoCoppel.csproj.CoreCompileInputs.cache
+C:\Users\Juan.277\source\repos\proyectoCoppel\proyectoCoppel\bin\Debug\proyectoCoppel.exe.config
+C:\Users\Juan.277\source\repos\proyectoCoppel\proyectoCoppel\bin\Debug\proyectoCoppel.exe
+C:\Users\Juan.277\source\repos\proyectoCoppel\proyectoCoppel\bin\Debug\proyectoCoppel.pdb
+C:\Users\Juan.277\source\repos\proyectoCoppel\proyectoCoppel\obj\Debug\proyectoCoppel.exe
+C:\Users\Juan.277\source\repos\proyectoCoppel\proyectoCoppel\obj\Debug\proyectoCoppel.pdb
